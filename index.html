@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Posicionamento Técnico - Micron</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gerador de Posicionamento Técnico - Micron</h1>
+
+    <form id="formData">
+      <label for="cliente">Nome do Cliente:</label>
+      <input type="text" id="cliente" required>
+
+      <label for="equipamento">Equipamento/ONU/Roteador:</label>
+      <input type="text" id="equipamento" required>
+
+      <label for="problema">Descrição do Problema:</label>
+      <textarea id="problema" rows="3" required></textarea>
+
+      <label for="acao">Ação Realizada:</label>
+      <textarea id="acao" rows="3" required></textarea>
+
+      <label for="resultado">Resultado/Validação:</label>
+      <textarea id="resultado" rows="3" required></textarea>
+
+      <button type="submit">Gerar Posicionamento</button>
+    </form>
+
+    <h2>Posicionamento Gerado:</h2>
+    <textarea id="output" rows="10" readonly></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
